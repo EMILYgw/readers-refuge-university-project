@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="it">
+ <head>
+  <meta charset="UTF-8">
+  <title>Il Rifugio Dei Lettori</title>
+
+  <!-- CSS aggiornato -->
+  <link rel="stylesheet" type="text/css" href="index.css">
+
+  <!-- JS aggiornato (fuori dalla cartella HTML) -->
+  <script src="../website_js/anagramma.js" defer></script>
+
+ </head>
+ <body>
+
+<header>  
+  <div id="intestazione">
+   <h1> IL RIFUGIO DEI LETTORI </h1> 
+  </div>
+</header>
+
+<ul class="menu">
+  <li><a title="Home" href="index.html"> HOME </a></li>	
+  <li><a title="Recensioni" href="recensioni.html"> RECENSIONI </a></li>
+  <li><a title="Notizie" href="notizie.html"> NOTIZIE </a></li>
+  <li><a title="Quiz" href="quiz.html"> QUIZ </a></li>
+  <li><a title="Puzzle" href="puzzle.html"> PUZZLE </a></li>
+  <li><a title="Anagramma" href="anagramma.html"> ANAGRAMMA</a></li>
+  <li><a title="Info" href="info.html"> INFO </a></li>
+</ul>
+
+<h2> ANAGRAMMA</h2>
+
+<div id="box">
+  <h2>Risolvi l'anagramma e indovina il libro nascosto!</h2>
+
+  <span id="numeroAnagramma"></span><br>
+  <span id="testoAnagramma"></span><br>
+  
+  <label for="risposta">Inserisci una risposta: </label>
+  <input type="text" name="risposta" id="risposta"><br>
+  <button id="invia">Invia</button>
+  <span id="risultato"></span>
+  <button id="inizia_anag">Inizia</button>
+</div>
+
+</body>
+</html>
